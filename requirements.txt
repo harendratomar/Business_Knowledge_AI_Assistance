@@ -1,0 +1,20 @@
+# FastAPI backend
+fastapi
+uvicorn
+python-multipart
+pydantic
+
+# Ingestion
+pdfplumber
+python-docx
+langdetect
+regex
+tqdm
+
+# ML / RAG
+sentence-transformers
+scikit-learn
+numpy
+
+# LLaMA (Ollama client)
+requests
